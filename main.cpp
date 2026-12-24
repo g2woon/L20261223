@@ -25,9 +25,10 @@ int main()
     cout << *(*(MoneyPP + 1) + 2) << endl;  // 7
     cout << *(*(MoneyPP + 3) + 3) << endl;  // 16
 
-    int (*MoneyPointer)[4] = Money;
-
-    cout << MoneyPointer[1][2] << endl;
+    
+    // 배열 포인터
+    int (*MoneyArrPtr)[4] = Money;
+    cout << MoneyArrPtr[1][2] << endl; // 7
 
     return 0;
 }
